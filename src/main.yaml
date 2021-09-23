@@ -126,7 +126,6 @@ $schema: Dialog
         谁: 小哈哥
         说:
         - 下面，我们先来学习Part1的内容：**简历各板块的撰写技巧**。
-    - 图片:
-        地址: https://static.cleword.cn/uploads/ac7de1c8/t_N4pMt1-Q1m9Zl_SG86H.JPG
+
         
     - 调用: 目录
