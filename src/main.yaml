@@ -21,6 +21,9 @@ $schema: Dialog
       地址: https://static.cleword.cn/uploads/89ffb262/8c9II5FyuI5vSe2DkbmbU.png
   
   内容:
+
+    - 调用: 开场图
+    
     - 发言:
         谁: 小哈哥
         说:
