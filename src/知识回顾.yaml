@@ -174,7 +174,8 @@ $schema: Slideshow
             路径: https://static.cleword.cn/uploads/89ffb262/03m7tyzkvaUJ3mU-46u-x.webp.JPG
             尺寸: 6
             对齐: 居中
-
+        - 换行:
+          
         - 文本:
             内容: |
              ####邮箱投递的注意事项
