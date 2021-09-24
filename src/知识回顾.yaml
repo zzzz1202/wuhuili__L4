@@ -15,14 +15,17 @@ $schema: Slideshow
             尺寸: 6
             字宽: 6
             对齐: 居中
+        - 换行:
+
         - 图片:
             路径: https://static.cleword.cn/uploads/89ffb262/xcM4DXXFZy-u2iDLnQhBe.webp.JPG
             尺寸: 6
             对齐: 居中
+        - 换行:
 
         - 文本:
             内容: |
-             ###1、个人信息
+             ####1、个人信息
             对齐: 居左
         - 换行:
 
@@ -40,7 +43,7 @@ $schema: Slideshow
 
         - 文本:
             内容: |
-             ###2、教育背景
+             ####2、教育背景
             对齐: 居左
         - 换行:
 
@@ -52,7 +55,7 @@ $schema: Slideshow
 
         - 文本:
             内容: |
-             ###3、自我评价
+             ####3、自我评价
             对齐: 居左
         - 换行:
 
