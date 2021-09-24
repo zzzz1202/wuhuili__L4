@@ -11,16 +11,16 @@ $schema: Slideshow
         - 布局:
             可视宽度: 大
         - 文本:
-            内容: Part1 高通过率简历的3大思维
+            内容: Part1 简历各板块的撰写技巧
             尺寸: 6
             字宽: 6
             对齐: 居中
         - 图片:
-            路径: https://static.cleword.cn/uploads/ac7de1c8/WvI0DRm7q91Ea31XbPMn2.JPG
+            路径: https://static.cleword.cn/uploads/89ffb262/xcM4DXXFZy-u2iDLnQhBe.webp.JPG
             尺寸: 6
             对齐: 居中
         - 文本:
-            内容: 1、自我视角/自我呈现思维
+            内容: 1、个人信息
             尺寸: 5
             字宽: 6
             对齐: 居左        
